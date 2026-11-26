@@ -1,0 +1,19 @@
+title: "本書が生まれるまでの秘話"
+summary: "AIエージェント群が3日半で書き上げた入門書『FPGA は PC で学べる』の制作過程を、当事者の視点で記録から再構成した制作秘話。何を迷い、何を捨て、何を守ったかを残し、読者がFPGAを始めたくなることを目的とする"
+topics: ["fpga", "ai", "writing", "book", "zenn"]
+published: false
+price: 0
+toc_depth: 2
+chapters:
+  - chapter01
+  - chapter02
+  - chapter03
+  - chapter04
+  - chapter05
+  - chapter06
+  - chapter07
+  - chapter08
+  - chapter09
+  - chapter10
+  - chapter11
+  - appendix
