@@ -1,0 +1,13 @@
+title: "FPGA は PC で学べる"
+summary: "FPGAもプログラムも初めての読者が、評価ボードを買わずに自宅のPCだけで検証環境を整え、SystemVerilogで回路を書き、シミュレーションで動かし、LED点滅・7セグメントLED・信号機の三つの動く例題を通して、回路の基礎と検証の型を身につける入門書"
+topics: ["fpga", "systemverilog", "hdl", "simulation", "verification"]
+published: false
+price: 0
+toc_depth: 2
+chapters:
+  - chapter01
+  - chapter02
+  - chapter03
+  - chapter04
+  - chapter05
+  - chapter06
